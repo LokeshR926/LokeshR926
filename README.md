@@ -1,16 +1,44 @@
-## Hi there 👋
+# Lokesh R - Portfolio
 
-<!--
-**LokeshR926/LokeshR926** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I’m Lokesh R, a Computer Science enthusiast focused on:
+- Microarchitecture & Branch Prediction research
+- Software Engineering & Full-stack development (MERN stack)
+- Algorithmic trading and quantitative finance
+- GATE preparation and competitive programming
 
-Here are some ideas to get you started:
+I enjoy building projects, exploring system-level programming, and contributing to open-source work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+
+## Skills
+- **Programming Languages:** C, C++, Python, Java, HTML
+- **Web Development:** MERN stack (MongoDB, Express, React, Node.js)
+- **System Architecture:** Branch Prediction, CPU/GPU microarchitecture
+- **Tools & Platforms:** Git/GitHub, VS Code, Ubuntu, WSL
+- **Other Interests:** Quantitative Finance, Algo Trading, Data Structures & Algorithms
+
+
+## Projects
+
+### Chess Game in C
+- Console-based 2-player chess game
+- Implements standard chess rules and move validation
+- [Repository Link](https://github.com/yourusername/ChessGame)
+
+### Branch Predictor Analysis
+- Detailed research and programmatic analysis of Intel, AMD, ARM branch predictors
+- Neural Network-based predictors (Perceptron, TAGE, L-TAGE)
+- Includes trace generation, benchmarking, and hardware insight
+- [Repository Link](https://github.com/yourusername/BranchPredictorAnalysis)
+
+### MERN Stack Projects
+- Example: Chat App / To-Do App
+- Full-stack applications with React front-end and Node.js backend
+- [Repository Link](https://github.com/yourusername/MERNProjects)
+
+## Contact
+- Email: lokesh08022002@gmail.com
+- LinkedIn:
+- GitHub: 
+
+
 -->
