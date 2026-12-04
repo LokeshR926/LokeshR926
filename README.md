@@ -1,44 +1,22 @@
-# Lokesh R - Portfolio
+### Lokesh R
+**Systems, Microarchitecture & AI Performance Engineer**  
+M.Tech Computer Science (SSSIHL) · M.Sc. Mathematics
 
-Hi! I’m Lokesh R, a Computer Science enthusiast focused on:
-- Microarchitecture & Branch Prediction research
-- Software Engineering & Full-stack development (MERN stack)
-- Algorithmic trading and quantitative finance
-- GATE preparation and competitive programming
+Focused on low-level performance engineering—spanning CPU branch prediction, hardware-aware simulation, and high-throughput LLM inference on NVIDIA H200 GPUs.
 
-I enjoy building projects, exploring system-level programming, and contributing to open-source work.
+---
 
+#### Flagship Work
+* **[vLLM & H200 Inference Benchmarking](#)** *(Active)* — Throughput, latency, and capacity planning benchmarks for LLM serving using `vLLM`, MLPerf workflows, and SLURM on NVIDIA H200.
+* **[ChampSim Branch Predictors](https://github.com/LokeshR926/ChampSim)** — Custom `TAGE`, `L-TAGE`, and `TAGE-SC` branch predictor implementations and upstream PRs evaluated on SPEC traces (IPC, MPKI, tag hit rates).
+* **[SIC/XE Machine Simulator & Assembler](#)** — C++ Fetch-Decode-Execute CPU engine, word-oriented memory model, and Pass-1 assembler with hashed opcode lookup.
+* **[toy-redis](https://github.com/LokeshR926/toy-redis)** — Lightweight in-memory key-value store implemented in C++ exploring event loops and systems networking.
 
-## Skills
-- **Programming Languages:** C, C++, Python, Java, HTML
-- **Web Development:** MERN stack (MongoDB, Express, React, Node.js)
-- **System Architecture:** Branch Prediction, CPU/GPU microarchitecture
-- **Tools & Platforms:** Git/GitHub, VS Code, Ubuntu, WSL
-- **Other Interests:** Quantitative Finance, Algo Trading, Data Structures & Algorithms
+#### Technical Stack
+* **Systems & Architecture:** C++, C, Linux `perf`, ChampSim, gem5, RISC-V
+* **AI Performance & ML:** Python, PyTorch, vLLM, MLPerf, SLURM, Scikit-learn, XGBoost
+* **Infrastructure & Tooling:** Linux (Ubuntu), Git, Docker, Make, Bash
 
+---
 
-## Projects
-
-### Chess Game in C
-- Console-based 2-player chess game
-- Implements standard chess rules and move validation
-- [Repository Link](https://github.com/yourusername/ChessGame)
-
-### Branch Predictor Analysis
-- Detailed research and programmatic analysis of Intel, AMD, ARM branch predictors
-- Neural Network-based predictors (Perceptron, TAGE, L-TAGE)
-- Includes trace generation, benchmarking, and hardware insight
-- [Repository Link](https://github.com/yourusername/BranchPredictorAnalysis)
-
-### MERN Stack Projects
-- Example: Chat App / To-Do App
-- Full-stack applications with React front-end and Node.js backend
-- [Repository Link](https://github.com/yourusername/MERNProjects)
-
-## Contact
-- Email: lokesh08022002@gmail.com
-- LinkedIn:
-- GitHub: 
-
-
--->
+[LinkedIn](https://www.linkedin.com/in/lokesh-r-915368272/) · [GitHub](https://github.com/LokeshR926) · [Email](mailto:lokesh08022002@gmail.com)
